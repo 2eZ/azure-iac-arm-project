@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "vnetName": { "value": "zeeshan-vnet" },
+    "addressPrefix": { "value": "10.0.0.0/16" },
+    "subnet1Name": { "value": "web-subnet" },
+    "subnet1Prefix": { "value": "10.0.1.0/24" },
+    "subnet2Name": { "value": "db-subnet" },
+    "subnet2Prefix": { "value": "10.0.2.0/24" },
+    "location": { "value": "eastus" }
+  }
+}
